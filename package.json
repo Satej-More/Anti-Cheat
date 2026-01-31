@@ -1,0 +1,44 @@
+{
+  "name": "anti-cheat-app-enhanced",
+  "version": "2.0.0",
+  "description": "Enhanced Anti-Cheat Exam App with AI-powered face detection and mobile/object detection",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@mediapipe/camera_utils": "^0.3.1640029074",
+    "@mediapipe/face_detection": "^0.4.1646425229",
+    "@mediapipe/face_mesh": "^0.4.1633559619",
+    "@reduxjs/toolkit": "^1.9.5",
+    "@tensorflow-models/coco-ssd": "^2.2.3",
+    "@tensorflow/tfjs": "^4.11.0",
+    "axios": "^1.4.0",
+    "jsonwebtoken": "^9.0.1",
+    "next": "13.4.12",
+    "next-auth": "^4.22.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-redux": "^8.1.2",
+    "react-webcam": "^7.1.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^14.0.0",
+    "@types/jest": "^29.5.3",
+    "@types/jsonwebtoken": "^9.0.2",
+    "@types/node": "20.4.5",
+    "@types/react": "18.2.18",
+    "@types/react-dom": "18.2.7",
+    "eslint": "8.46.0",
+    "eslint-config-next": "13.4.12",
+    "jest": "^29.6.2",
+    "jest-environment-jsdom": "^29.6.2",
+    "sass": "^1.64.2",
+    "typescript": "5.1.6"
+  }
+}
