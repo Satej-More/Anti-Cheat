@@ -274,18 +274,6 @@ Contributions are welcome! Please follow these steps:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
-
-- Original project by [prathamesh-mutkure](https://github.com/prathamesh-mutkure/anti-cheat-app-web)
-- Google MediaPipe team for face detection
-- TensorFlow.js team for browser ML capabilities
-- COCO dataset team for pre-trained models
-
-## 📞 Support
-
-For issues, questions, or suggestions:
-- Open an issue on GitHub
-- Contact: [your-email@example.com]
 
 ## 📸 Screenshots
 
